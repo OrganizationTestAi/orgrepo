@@ -5,7 +5,9 @@ from django.conf import settings
 import requests
 
 GITHUB_TOKEN = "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"
+TOKEN = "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"
 OWNER = "learningnew111111"
+TOKEN1 = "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"
 REPO = "orgtest"
 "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"
 url = f"https://api.github.com/repos/{OWNER}/{REPO}/dependabot/alerts"
