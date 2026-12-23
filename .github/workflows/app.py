@@ -2,7 +2,7 @@ from flask import Flask, request
 import os
 
 app = Flask(__name__)
-password="abc1234"
+password="abc12345"
 
 @app.route('/ping')
 def ping():
