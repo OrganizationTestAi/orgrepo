@@ -2,6 +2,7 @@ from flask import Flask, request
 import os
 
 app = Flask(__name__)
+password="abc1234"
 
 @app.route('/ping')
 def ping():
@@ -13,3 +14,4 @@ def ping():
     return "Ping completed"
 
 app.run(host="0.0.0.0", port=5000)
+
